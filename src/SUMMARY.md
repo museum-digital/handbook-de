@@ -262,6 +262,7 @@
 - [Vergangene Sammlungsmanagementsysteme](./misc/CMS/README.md)
   - [Johann\@Hilf](./misc/CMS/JohannHilf.md)
   - [Primus 2.0](./misc/CMS/Primus2-Bawue.md)
+- [Glossar](./misc/Glossar.md)
 
 -----------
 
