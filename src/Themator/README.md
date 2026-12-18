@@ -40,7 +40,7 @@ Eingabemoduls unter dem Reiter *Themen * nur ein Eintrag: die
 vorangelegte Startseite. Mit einem Klick auf den Eintrag, gelangt man
 zur Eingabeoberfläche.
 
--   [Eingabeoberfläche](?lan=de&q=Ausgabe/Digitale%20Ausstellungen/Eingabeoberfläche)
+-   [Eingabeoberfläche](Eingabe.html)
 -   Vertiefung WYSIWYG-Editor (in Bearbeitung)
 -   Vertiefung CSS für md/Story (in Bearbeitung)
 

@@ -6,4 +6,4 @@ Nicht nur hier im Handbuch wird museum-digital beschrieben. Allgemein werden Pr�
 
 Hier finden sich weitere Anleitungen und Handreichungen zu museum-digital.
 
-- ["Objektpublikation mit museum-digital:sachsen": Materialien der S채chsischen Landesstelle f체r Museumswesen - Staatliche Kunstsammlungen Dresden](https://museumswesen.skd.museum/fileadmin/userfiles/Saechsische_Landesstelle_fuer_Museumswesen/Publikationen/Handreichung_museum-digital_-_Publikation.pdf)
+- "Objektpublikation mit museum-digital:sachsen": Materialien der S채chsischen Landesstelle f체r Museumswesen - Staatliche Kunstsammlungen Dresden (nicht mehr verf체gbar.)

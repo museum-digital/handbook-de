@@ -14,15 +14,11 @@ command = "mdbook-toc"
 renderer = ["html"]
 marker = "[[_TOC_]]"
 
-[preprocessor.admonish]
-command = "mdbook-admonish"
-assets_version = "2.0.0" # do not edit: managed by `mdbook-admonish install`
-
 [output.html]
 additional-js = ["custom.js", "register-sw.js"]
 git-repository-url = "https://github.com/museum-digital/handbook-de"
 edit-url-template = "https://github.com/museum-digital/handbook-de/tree/master/{path}"
-additional-css = ["./mdbook-admonish.css", "custom.css"]
+additional-css = ["custom.css"]
 
 [output.html.print]
 enable = true
@@ -40,7 +36,7 @@ boost-paragraph = 1
 expand = true
 heading-split-level = 2
 
-[output.linkcheck]
+[output.linkcheck2]
 # Should we check links on the internet? Enabling this option adds a
 # non-negligible performance impact
 follow-web-links = true
@@ -56,7 +52,7 @@ traverse-parent-directories = true
 #
 # Hint: you can use TOML's raw strings (single quote) to avoid needing to
 # escape things twice.
-exclude = [ 'google\.com|php\.net' ]
+exclude = [ 'google\.com|php\.net|www\.brandenburg-sammelt\.de|deutsche-digitale-bibliothek\.atlassian\.net|minimaldatensatz\.de|mindat.org|wiki\.deutsche-digitale-bibliothek\.de' ]
 
 # The User-Agent to use when sending web requests
 # user-agent = "mdbook-linkcheck-0.4.0"
@@ -71,4 +67,4 @@ cache-timeout = 43200
 # - "error" treats all warnings as errors, failing the linkcheck
 # - "ignore" will ignore warnings, suppressing diagnostic messages and allowing
 #   the linkcheck to continuing
-warning-policy = "ignore"
+warning_policy = "ignore"

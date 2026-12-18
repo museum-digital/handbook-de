@@ -8,8 +8,8 @@ Eine Abhilfe kann hierbei eine eingebaute Vollständigkeitsprüfung liefern, die
 
 | Name                       | Datenformat | Prüfung   | Notiz     |
 |----------------------------|-------------|-----------|-----------|
-| Adlib / Axiell Collections | XML         | Ja        | Für die XML-Exportdaten aus [Axiell Adlib / Axiell Collections](https://www.axiell.com/de/loesungen/produkt/adlib/). Arbeitet am besten mit dem "gruppierten" Export von Adlib / Axiell Collections. |
-| Adlib / Axiell Collections | CSV         | JA        | Parser für CSV-Exportdaten aus [Axiell Adlib / Axiell Collections](https://www.axiell.com/de/loesungen/produkt/adlib/).                  |
+| Adlib / Axiell Collections | XML         | Ja        | Für die XML-Exportdaten aus [Axiell Adlib / Axiell Collections](https://web.archive.org/web/20260113081534/https://www.axiell.com/de/loesungen/produkt/adlib/). Arbeitet am besten mit dem "gruppierten" Export von Adlib / Axiell Collections. |
+| Adlib / Axiell Collections | CSV         | JA        | Parser für CSV-Exportdaten aus [Axiell Adlib / Axiell Collections](https://web.archive.org/web/20260113081534/https://www.axiell.com/de/loesungen/produkt/adlib/).                  |
 | Beecollect (2022)          | XML         | Teilweise | Ein Parser für Becollect-Exporte der sächsischen Industriemuseen, die ein sehr anderes Format als die vorherigen haben. Ansonsten: siehe oben. |
 | csvxml                     | XML         | Ja        | Der Referenz-Parser für das [Standard-Importformat](./CSVXML.md) von museum-digital. |
 | csvxml_json                | JSON        | Ja        | Eine JSON-basierte Variante des CSVXML-Formats. |
@@ -18,7 +18,7 @@ Eine Abhilfe kann hierbei eine eingebaute Vollständigkeitsprüfung liefern, die
 | IKMK                       | JSON        | Ja        | Parser für die `json_ext`-Exportdaten aus den verschiedenen Instanzen des "Interaktiven Katalog des Münzkabinetts". |
 | imdas pro (lmw)            | XML         | Nein      | Parser für die Export-Daten des [Landesmuseums Württemberg](https://www.landesmuseum-stuttgart.de/). Ob sich der Parser auch für die Exporte aus anderen Instanzen von Imdas Pro benutzen lässt, ist bisher unbekannt |
 | Johann@Hilf                | CSV         | Ja        | Johann@Hilf war der Vorgänger von Primus und arbeitete auf Basis von MS-Access. Der Johann@Hilf-Parser arbeitet mit einem CSV-Export der Access-Datenbank. |
-| Primus                     | XML         | Ja        | Parser für die aus [Primus](https://www.landesstelle.de/service/primus/) exportierten Daten. Deckt die Felder eines Gesamt-Exports ab. |
+| Primus                     | XML         | Ja        | Parser für die aus [Primus](../misc/CMS/Primus2-Bawue.md) exportierten Daten. Deckt die Felder eines Gesamt-Exports ab. |
 | Robotron Daphne            | CSV         | Ja        | Parser für Daten aus dem Standard-Export von Robotron Daphne. |
 | LIDO                       | XML         | Teilweise | Parser für nach dem Austauschstandard [LIDO](../misc/Formate/XML/LIDO.md) geformte Daten. Es werden sowohl LIDO 1.0 als auch LIDO 1.1 unterstützt. Der gerade in Entwicklung befindliche [EODEM-Standard](../misc/Formate/XML/EODEM.md) wird als Erweiterung von LIDO ebenfalls vom LIDO-Parser abgedeckt (derzeit funktional mit EODEM 0.08). |
 

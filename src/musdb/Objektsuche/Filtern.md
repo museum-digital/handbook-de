@@ -66,7 +66,7 @@ Der nächste Unterbereich zeigt das Feld an, in dem gesucht wurde (bzw., dass es
 
 Der letzte standardmäßig sichtbare Unterbereich ist eine Anzeige des Suchbegriffs selbst.
 
-Möchte man die Suchbedingung löschen, so muss man zuerst mit der Maus über die jeweilige Kachel fahren. Mit dem Überfahren der Kachel wird ein "X" am rechten Rand der Suchbedingungs-Anzeige sichtbar. Klick man darauf, ist die durch die Kachel repräsentierte Suchbedingung entfernt (möchte man alle Filter entfernen, kann man auf "Filter entfernen" [s.u.] oder ganz einfach oben in der Navigation auf "Objekt" klicken).
+Möchte man die Suchbedingung löschen, so muss man zuerst mit der Maus über die jeweilige Kachel fahren. Mit dem Überfahren der Kachel wird ein "X" am rechten Rand der Suchbedingungs-Anzeige sichtbar. Klick man darauf, ist die durch die Kachel repräsentierte Suchbedingung entfernt (möchte man alle Filter entfernen, kann man auf "Filter entfernen" \[s.u.\] oder ganz einfach oben in der Navigation auf "Objekt" klicken).
 
 Schneller Suchen: Gesonderte Eingabefelder für die Suche in einer Kategorie
 ---------------------------------------------------------------------------

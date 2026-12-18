@@ -179,7 +179,6 @@
     - [Räume bearbeiten](./musdb/Spaces/Raum-bearbeiten.md)
     - [Dashboard mit Klimamessung](./musdb/Spaces/Sensoren-Dashboard.md)
   - [Abbildungen](./musdb/Objekte/Abbildungen.md)
-    - [Stapelbearbeitung für Bildlizenzen](./musdb/Objekte/Abbildungen/Bildlizenzen-Stapelbearbeitung.md)
   - ["Hintergründe"]() <!-- (./musdb/Besuchermanagement/README.md) -->
     - [Statements](./musdb/background/statements.md)
   - [Weiteres]() <!-- (./musdb/Besuchermanagement/README.md) -->
@@ -262,6 +261,7 @@
     - [EODEM](./misc/Formate/XML/EODEM.md)
 - [Vergangene Sammlungsmanagementsysteme](./misc/CMS/README.md)
   - [Johann\@Hilf](./misc/CMS/JohannHilf.md)
+  - [Primus 2.0](./misc/CMS/Primus2-Bawue.md)
 
 -----------
 

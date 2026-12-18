@@ -8,7 +8,7 @@ Um Daten zu importieren, müssen diese zuerst einmal auf den Server gelangen. Di
 
 Auf dem Reiter WebDAV findet sich nach einer kurzen Erklärung ein Button zum Generieren der zur Benutzung der Schnittstelle nötigen Zugangsdaten. Für den Zugang zur WebDAV-Schnittstelle wird dabei ein eigenes Password automatisch generiert, das an einem sicheren Ort gespeichert werden sollte (geht es verloren, kann jedoch ein neues generiert werden).
 
-Sind die Logindaten generiert, kann man sich im zweiten Schritt mit einem WebDAV-Client mit dem Server verbinden (z.B. [WinSCP](https://winscp.net/eng/docs/lang:de) unter Windows, unter Linux kann etwa der Standard-Dateimanager der Desktop-Oberfläche Gnome direkt mit WebDAV umgehen).
+Sind die Logindaten generiert, kann man sich im zweiten Schritt mit einem WebDAV-Client mit dem Server verbinden (z.B. [WinSCP](https://en.wikipedia.org/wiki/WinSCP) unter Windows, unter Linux kann etwa der Standard-Dateimanager der Desktop-Oberfläche Gnome direkt mit WebDAV umgehen).
 
 Im Hauptverzeichnis finden sich schon beim ersten Einloggen zwei Dateien und zwei Ordner. In der Datei `README.md` wird das Importprozedere noch einmal genauer erläutert, während die Datei `import_config.sample.txt`  als Grundlage für das Schreiben einer eigenen Importkonfiguration genutzt werden kann. In die Ordner `IMPORT_IMG` und `IMPORT_XML` können die zu importierenden Daten hochgeladen werden.
 
