@@ -30,9 +30,9 @@ Das Symbolmenu am oberen Rand der Navigationsspalte enthält folgende Schalter:
 Unterhalb des Symbolmenus findet sich ein einfacher Suchschlitz, Sortier- und Auswahlmöglichkeiten sowie - in der Sektion "Fehlende Information" - gespeicherte Abfragen zur fokussierten Bereinigung der Vokabulars. Die Möglichkeiten und Abfragen sind notgedrungen vokabularspezifisch. Im folgenden wird der Einsatz von nodac: Akteure für das Verzeichnis der Akteure bei museum-digital erläutert. Um nodac: Akteure  mit einem externen Verzeichnis, das anders strukturiert ist, zu verwenden, sind gegebenenfalls kleine Anpassungen nötig.
 
 Bei museum-digital werden Bezeichnungen von Akteuren in vier Formen gespeichert (die sich ineinander umrechnen lassen).
-- "Erweiterter Name", etwa "Heinrich Heine (1797-1856)", also [Vorname] [Nachname] [(][Geburtsjahr][)][-][(][Sterbejahr][}].
-- "Gebräuchlicher Name", etwa "Heinrich Heine", also [Vorname] [Nachname].
-- "Sortiername", etwa "Heine, Heinrich", also [Nachname], [Vorname].
+- "Erweiterter Name", etwa "Heinrich Heine (1797-1856)", also `[Vorname]` `[Nachname]` `[(]` `[Geburtsjahr]` `[)]` `[-]` `[(]` `[Sterbejahr]` `[}]`.
+- "Gebräuchlicher Name", etwa "Heinrich Heine", also `[Vorname]` `[Nachname]`.
+- "Sortiername", etwa "Heine, Heinrich", also `[Nachname]`, `[Vorname]`.
 - Getrennte Felder für Vorname, Nachname, Geburtsjahr, Sterbejahr, etc.
 
 ![nodac: Akteure Such und Auswahlmöglicheiten auf Startseite und in Trefferliste](../assets/nodac/nodac_actors_choises.jpg)

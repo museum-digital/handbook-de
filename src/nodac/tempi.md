@@ -27,9 +27,9 @@ Ende: Jahrhunderte enden mit dem Jahr 00, d.h. 19. Jahrhundert endet mit 1900
 "Frühes" und "Spätes" sind wie "Anfang" und "Ende" zu behandeln, also "Frühes 19. Jahrhundert" ==> 1801-1820, "Spätes 19. Jahrhundert" ==> 1880-1900
 "Erste Hälfte" wird umgerechnet bis zur Mitte, d.h. "Erste Hälfte 19. Jahrhundert" ==> 1801-1850
 "Zweite Hälfte" wird umgerechnet ab Mitte plus 1, d.h. "Zweite Hälfte 19. Jahrhundert" ==> 1851-1900
-"Erstes Drittel" wird umgerechnet bis [xx]33, d.h. "Erstes Drittel 19. Jahrhundert" ==> 1801-1833
-"Zweites Drittel" wird umgerechnet bis [xx]67, d.h. "Zweites Drittel 19. Jahrhundert" ==> 1834-1867
-"Drittes Drittel" wird umgerechnet ab [xx]68, d.h. "Drittes Drittel 19. Jahrhundert" 00> 1868-1900
+"Erstes Drittel" wird umgerechnet bis `[xx]`33, d.h. "Erstes Drittel 19. Jahrhundert" ==> 1801-1833
+"Zweites Drittel" wird umgerechnet bis `[xx]`67, d.h. "Zweites Drittel 19. Jahrhundert" ==> 1834-1867
+"Drittes Drittel" wird umgerechnet ab `[xx]`68, d.h. "Drittes Drittel 19. Jahrhundert" 00> 1868-1900
 Entsprechend gilt für "Viertel": 1. 01-25, 2. 26-50, 3. 51-75, 4. 76-00. "Drittes Viertel 17. Jahrhundert" wird also zu 1651-1675
 
 ### Jahrzehnte ###
