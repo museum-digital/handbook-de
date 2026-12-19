@@ -20,6 +20,15 @@ Institutionen sind im Kontext von museum-digital teilnehmende Museen und verwand
 
 musdb ist das Sammlungsmanagementsystem von museum-digital.
 
+## Schnellnavigation
+
+Schnellnavigation ist der linke Teil der Navigationsleiste in musdb und
+bündelt die Menüpunkte der Entitätstypen, die dort direkt sichtbar stehen.
+Der Begriff ist nur im Kontext von musdb gebräuchlich. Über das
+Hamburger-Menü lassen sich weitere Entitätstypen in die Schnellnavigation
+übernehmen (UI-Beschriftung: „Schnellzugriff hinzufügen“) oder daraus
+entfernen („Schnellzugriff entfernen“).
+
 ## Orte
 
 "Orte" werden an vielen Stellen bei museum-digital genutzt, etwa bei Ereignissen zu Objekten ("Wer hat das Objekt wann genutzt"). Sie werden über die gemeinsam kontrollierten genutzten kontrollierten Vokabulare von museum-digital verwaltet und bei ihrer Erfassung automatisch über md:term publiziert.

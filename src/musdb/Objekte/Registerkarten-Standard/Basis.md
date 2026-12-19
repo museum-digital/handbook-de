@@ -11,7 +11,7 @@ Verknüpfen von Abbildungen oder ähnlichen Ressourcen.
 
 Sobald Sie die Registerkarte \"Ansicht\" aktivieren (im Menü
 \"Persönliche Einstellungen - Erläuterung:
-[hier](../../UI/Navigationsleiste.md)),
+[hier](../../UI/Navigation/README.md)),
 verschwindet die Leiste für Abbildungen etc. und ist fortan über diese
 Registerkarte erreichbar. In der Standardeinstellung ist die
 Registerkarte \"Ansicht\" aktiviert und die Registerkarte \"Basis\" hat

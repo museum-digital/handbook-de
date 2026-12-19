@@ -24,7 +24,7 @@ Das Theming wird über das Profilbild bzw. das Account-Symbol in der
 Navigationsleiste aufgerufen: fährt die Maus über das Symbol, erscheint
 ein Menü, in welchem die Option „Theming" ausgewählt wird.
 
-![Das über das Profilbild geöffnete Menü mit der Option „Theming"](../../assets/musdb/navigation/theming/profilmenue-theming.png)
+![Das über das Profilbild geöffnete Menü mit der Option „Theming"](../../../assets/musdb/navigation/theming/profilmenue-theming.png)
 
 Beim Auswählen von „Theming" öffnet sich ein Overlay mit der Überschrift
 „Theming". Darin steht das Angebot von musdb, einerseits Anpassungen des
@@ -53,7 +53,7 @@ Darstellung vorgenommen wird):
 - „Abschicken-Buttons auf voller Breite"
 - „Erhöhte Minimal-Höhe für Textfelder"
 
-![Das Theming-Overlay mit den Abschnitten „Layout" und „Farbe"](../../assets/musdb/navigation/theming/theming-overlay.png)
+![Das Theming-Overlay mit den Abschnitten „Layout" und „Farbe"](../../../assets/musdb/navigation/theming/theming-overlay.png)
 
 Farbe
 -----
