@@ -13,10 +13,9 @@ Nachhinein und entgegen der Vorgabe durch die Benutzerrolle eingestellt werden.
 Als nächstes wird die Perspektive des ersten Unterkapitels umgedreht: Es wird beschrieben,
 [wie man selbst Accounts für Andere anlegen kann](Neues-Kontro-hinzufuegen.md).
 
-In den Sektionen ["Einstellungen (Privat)"](Einstellungen.md) und
-["Kontoeinstellungen und Sicherheit"](Kontoeinstellungen.md) werden
+Die Sektion ["Kontoeinstellungen und Sicherheit"](Kontoeinstellungen.md) erklärt
 verschiedene Möglichkeiten, sich die Oberfläche von musdb anzupassen und das eigene Konto
-abzusichern erklärt.
+abzusichern.
 
 Eine dieser Einstellungen ist die Möglichkeit, grundlegende Informationen - eine
 kurze Biographie und vor allem Kontaktinformationen - zu sich selbst für andere

@@ -78,7 +78,6 @@
     - [Benutzerprofil](./musdb/Benutzerkonto/Profil.md)
   - [Benutzeroberfläche](./musdb/UI/README.md)
     - [Seitenaufbau](./musdb/UI/Seitenaufbau.md)
-    - [Persönliche Einstellungen](./musdb/Benutzerkonto/Einstellungen.md)
     - [Navigationsleiste](./musdb/UI/Navigation/README.md)
       - [Theming](./musdb/UI/Navigation/Theming.md)
     - [Übersichts-Suche](./musdb/UI/overall_search.md)

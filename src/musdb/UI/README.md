@@ -2,7 +2,7 @@
 
 museum-digital soll für Alle leicht nutzbar sein! Dieser Anspruch hat dazu geführt, dass die Benutzeroberfläche dynamisch ist und in weiten Teilen den eigenen Ansprüchen und Absichten angepasst werden kann. Es werden immer nur jene Schalter angezeigt und solche Funktionen angeboten, die der jeweilige Nutzer auch nutzen darf und nutzen können will.
 
-Die Steuerung übernimmt der Nutzer über das Menu [Persönliche Einstellungen](../../musdb/Benutzerkonto/Einstellungen.md). Jemand, der in der Rolle "Museumsdirektor" angemeldet ist, kann zudem [Einstellungen für das Museum](../../musdb/Museum/Einstellungen.md) bestimmen, die dann museumsweit gelten. Die Grundstruktur der Benutzeroberfläche ändert sich jedoch nicht mit den getätigten Einstellungen. Am oberen Rand des Bildschirms erscheint stets eine Leiste, die Auskunft gibt, wo man sich gerade befindet, Zugang zum Menu "Persönliche Einstellungen" erlaubt und eine Reihe von Symbolen in einer Navigationsleiste enthält.
+Die Steuerung übernimmt der Nutzer über das Menu "Persönliche Einstellungen". Jemand, der in der Rolle "Museumsdirektor" angemeldet ist, kann zudem [Einstellungen für das Museum](../../musdb/Museum/Einstellungen.md) bestimmen, die dann museumsweit gelten. Die Grundstruktur der Benutzeroberfläche ändert sich jedoch nicht mit den getätigten Einstellungen. Am oberen Rand des Bildschirms erscheint stets eine Leiste, die Auskunft gibt, wo man sich gerade befindet, Zugang zum Menu "Persönliche Einstellungen" erlaubt und eine Reihe von Symbolen in einer Navigationsleiste enthält.
 
 ![Oberste Leiste](../../assets/musdb/navigation/top_navigation.png "Oberste Leiste von musdb")
 
