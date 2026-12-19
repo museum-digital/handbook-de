@@ -80,6 +80,7 @@
     - [Seitenaufbau](./musdb/UI/Seitenaufbau.md)
     - [Persönliche Einstellungen](./musdb/Benutzerkonto/Einstellungen.md)
     - [Navigationsleiste](./musdb/UI/Navigationsleiste.md)
+      - [Theming](./musdb/UI/Theming.md)
     - [Übersichts-Suche](./musdb/UI/overall_search.md)
     - [Toolbar](./musdb/UI/toolbar.md)
     - [Tastenkürzel](./musdb/UI/Keyboard.md)
