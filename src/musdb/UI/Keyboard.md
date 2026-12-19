@@ -16,10 +16,10 @@ Einfache Tastenkürzel
 
 | Tastenkombination     | Funktion                                     | Bedingung                                                                            |
 |-----------------------|----------------------------------------------|--------------------------------------------------------------------------------------|
-| <kbd>STRG+Links<kbd>  | Zur vorherigen Seite in Übersicht navigieren | Eine vorherige (Übersichts-)Seite existiert                                          |
-| <kbd>STRG+Rechts<kbd> | Zur nächsten Seite in Übersicht navigieren   | Eine nächste (Übersichts-)Seite existiert                                            |
-| <kbd>STRG+k<kbd>      | Objekt zum vergleichen Vormerken             | Sie befinden sich auf einer Objektseite                                              |
-| <kbd>STRG+r<kbd>      | Textbaustein-Menü aktivieren                 | Der Cursor steht in einem Eingabefeld                                                |
+| <kbd>STRG+Links</kbd> | Zur vorherigen Seite in Übersicht navigieren | Eine vorherige (Übersichts-)Seite existiert                                          |
+| <kbd>STRG+Rechts</kbd> | Zur nächsten Seite in Übersicht navigieren   | Eine nächste (Übersichts-)Seite existiert                                            |
+| <kbd>STRG+k</kbd>      | Objekt zum vergleichen Vormerken             | Sie befinden sich auf einer Objektseite                                              |
+| <kbd>STRG+r</kbd>      | Textbaustein-Menü aktivieren                 | Der Cursor steht in einem Eingabefeld                                                |
 | <kbd>STRG+\#</kbd>    | Angaben-aus-gleichem-Feld-Menü aktivieren    | Der Cursor steht in einem Eingabefeld, für welches diese Funktion freigeschaltet ist |
 
 ### Objekte vergleichen
@@ -52,7 +52,7 @@ Hierbei ist auf einige Beschränkungen hinzuweisen:
 
 ### Die Angaben-aus-gleichem-Feld-Funktion
 
-Durch drücken von <kbd>[STRG+\#</kbd> in einem Eingabefeld auf Objektseiten
+Durch drücken von <kbd>STRG+\#</kbd> in einem Eingabefeld auf Objektseiten
 (Eingabe und Bearbeitung) erreicht man das
 Angaben-aus-gleichem-Feld-Menü. Wie das Menü für Textbausteine erscheint
 es am rechten Bildschirmrand. Im Menü aufgelistet finden Sie (links)
