@@ -28,6 +28,8 @@ Die im Kopfbereich und in der Seitenspalte untergebrachten einzelnen Funktionen 
 - **Seitenspalte links** — Über die Seitenspalte werden Suchfilter gesetzt, mit denen die in der Übersicht angezeigten Datensätze eingegrenzt werden. Zusätzlich können in der Seitenspalte weitere Funktionen eingeblendet werden, etwa zur Anzeige von Hierarchien.
 - **Hauptbereich rechts** — Im Hauptbereich steht oben ein Header, der für jede Übersichtsseite vorhanden ist: In seiner Mitte wird die Anzahl der gefundenen Treffer angezeigt, daneben befinden sich die Symbole zum Umschalten der Ansichtsform. Der Hauptbereich zeigt den Inhalt der aktuellen Übersicht.
 
+Unten rechts in der Übersicht befindet sich eine +-Schaltfläche, über die ein neuer Datensatz angelegt wird. Die Schaltfläche erscheint nur, wenn der aktuelle Benutzer die entsprechenden Rechte hat; sie öffnet die Seite zum Hinzufügen des jeweiligen Datensatztyps.
+
 Ein Klick auf einen Eintrag in einer Übersicht öffnet die Bearbeitungsseite des entsprechenden Datensatzes.
 
 ### Ansichten der Übersichtsseiten

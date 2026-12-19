@@ -8,6 +8,10 @@
 
 Ausstellungen können beim Museum Digital in MusTB erfasst und über die öffentlichen Portale publiziert werden. Sie beschreiben längere in einem Museum stattfindende öffentlich begehbare Schauen von Objekten.
 
+## Datensatzgeschichte
+
+Der Reiter „Datensatz“ zeigt die Änderungshistorie eines Datensatzes als Diagramm und Tabelle. Er ist für alle Arten von Einträgen gleich aufgebaut.
+
 ## Erwerbung
 
 Erwerbungen können im Rahmen von museum-digital musdb erfassen werden und beschreiben, wie ein oder mehrere Objekte ins Museum gekommen sind.
