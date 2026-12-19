@@ -2,7 +2,7 @@
 
 ## Die Seitenspalte / Vorgeschlagene Filter
 
-- Abonnements für andere Inhalte über die [Toolbar](../UI/toolbar.md) setzbar
+- Abonnements für andere Inhalte über die Toolbar setzbar
 
 ## Verschiedene Ansichten
 
