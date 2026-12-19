@@ -16,6 +16,10 @@ Der Reiter „Datensatz“ zeigt die Änderungshistorie eines Datensatzes als Di
 
 Erwerbungen können im Rahmen von museum-digital musdb erfassen werden und beschreiben, wie ein oder mehrere Objekte ins Museum gekommen sind.
 
+## ISIL
+
+ISIL steht für „International Standard Identifier for Libraries and Related Organizations“. ISIL-Nummern werden bei museum-digital beim Export und in den Schnittstellen zur Generierung von Identifiern genutzt. Sie können auf Museumsebene und auf Sammlungsebene erfasst werden, wobei die Nummer einer Sammlung von der des Museums abweichen kann.
+
 ## Institution
 
 Institutionen sind im Kontext von museum-digital teilnehmende Museen und verwandte Einrichtungen. In den öffentlichen Portalen von museum-digital und in musdb bilden sie die grundlegende Einheit, mit der Benutzerkonten, Objekte usw. notwendigerweise verknüpft sind. Im Rahmen von musdb werden die Begriffe „Institution“ und „Museum“ synonym verwendet.
@@ -23,6 +27,14 @@ Institutionen sind im Kontext von museum-digital teilnehmende Museen und verwand
 ## musdb
 
 musdb ist das Sammlungsmanagementsystem von museum-digital.
+
+## Sammlung
+
+Sammlungen sind die gröbste und universellste Art, Objekte innerhalb eines Museums zu gruppieren. Jedes Museum definiert seine Sammlungsstruktur frei — etwa nach organisatorischen Einheiten, Sachgebieten oder historischen Hintergründen —, und üblicherweise ist jedes Objekt genau einer Sammlung zugeordnet. Sammlungen sind neben dem Museum Anker, an dem spezifische Berechtigungen für Benutzer gesetzt werden können.
+
+## Sammlungssignatur
+
+Eine Sammlungssignatur ist eine auf Sammlungsebene festgelegte Kennung, die — sofern die entsprechende Einstellung im Museum getroffen wurde — beim automatischen Generieren von Inventarnummern für Objekte der Sammlung genutzt wird. UI-Beschriftung in musdb: „Sammlungs-Signatur“.
 
 ## Schnellnavigation
 
@@ -48,3 +60,7 @@ entfernen („Schnellzugriff entfernen“).
 ## Veranstaltungen
 
 Veranstaltungen können bei museum-digital in musdb erfasst und über die öffentlichen Portale publiziert werden. Sie sind nicht mit den Ausstellungen zu verwechseln, die eine eigene Kategorie bilden.
+
+## Verschlagwortung
+
+Verschlagwortung ist die Zuordnung von Schlagworten zu Datensätzen. In musdb kann sie für Bildinhalte automatisch aktiviert werden, etwa auf Sammlungsebene über den Schalter „Iconographische Bilderkennung aktivieren“.
