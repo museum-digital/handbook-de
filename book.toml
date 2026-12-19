@@ -52,7 +52,7 @@ traverse-parent-directories = true
 #
 # Hint: you can use TOML's raw strings (single quote) to avoid needing to
 # escape things twice.
-exclude = [ 'google\.com|php\.net|www\.brandenburg-sammelt\.de|deutsche-digitale-bibliothek\.atlassian\.net|minimaldatensatz\.de|mindat.org|wiki\.deutsche-digitale-bibliothek\.de|www\.solvatec\.com|uncommonculture\.org' ]
+exclude = [ 'google\.com|php\.net|www\.brandenburg-sammelt\.de|deutsche-digitale-bibliothek\.atlassian\.net|minimaldatensatz\.de|mindat.org|wiki\.deutsche-digitale-bibliothek\.de|www\.solvatec\.com|uncommonculture\.org|web\.archive\.org|www\.europeana\.eu' ]
 
 # The User-Agent to use when sending web requests
 # user-agent = "mdbook-linkcheck-0.4.0"
