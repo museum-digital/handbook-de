@@ -33,7 +33,7 @@ neuen Eintrags des jeweiligen Entitätstyps und dem Eintrag
 aus der Schnellnavigation entfernt; der Bereich bleibt erreichbar, ist ab
 dann aber nur noch über das Hamburger-Menü sichtbar. Der Eintrag zum Anlegen führt auf die Seite, auf
 der ein neuer Datensatz angelegt wird; der Seitenaufbau solcher Seiten ist
-unter [Seitenaufbau](../Seitenaufbau.md) beschrieben, die Einzelheiten
+unter [Seitenaufbau](../README.md) beschrieben, die Einzelheiten
 unterscheiden sich je nach Entitätstyp auf den Seiten der jeweiligen
 Entitäten.
 
