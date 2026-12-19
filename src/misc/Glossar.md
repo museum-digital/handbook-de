@@ -14,7 +14,7 @@ Erwerbungen können im Rahmen von museum-digital musdb erfassen werden und besch
 
 ## Institution
 
-Institutionen sind im Kontext von museum-digital teilnehmende Museen und verwandte Einrichtungen. In den öffentlichen Portalen von museum-digital und in musdb bilden sie die grundlegende Einheit, mit der Benutzerkonten, Objekte usw. notwendigerweise verknüpft sind.
+Institutionen sind im Kontext von museum-digital teilnehmende Museen und verwandte Einrichtungen. In den öffentlichen Portalen von museum-digital und in musdb bilden sie die grundlegende Einheit, mit der Benutzerkonten, Objekte usw. notwendigerweise verknüpft sind. Im Rahmen von musdb werden die Begriffe „Institution“ und „Museum“ synonym verwendet.
 
 ## musdb
 
