@@ -76,7 +76,7 @@
       - [Benachrichtigungen](./musdb/Benutzerkonto/Benachrichtigungen.md)
       - [Integration mit Nextcloud](./musdb/Benutzerkonto/Nextcloud-Integration.md)
     - [Benutzerprofil](./musdb/Benutzerkonto/Profil.md)
-  - [Seitenaufbau](./musdb/UI/README.md)
+  - [Benutzeroberfläche](./musdb/UI/README.md)
     - [Navigationsleiste](./musdb/UI/Navigation/README.md)
       - [Theming](./musdb/UI/Navigation/Theming.md)
     - [Übersichtssuche](./musdb/UI/overall_search.md)
