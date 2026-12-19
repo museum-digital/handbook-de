@@ -72,7 +72,7 @@ werden beim Überfahren als Tool-Tipp eingeblendet.
 ### Suche
 
 Das Lupen-Symbol steuert die Suche in musdb; dazu wird die
-[Übersichts-Suche](../overall_search.md) geöffnet, mit der Einträge aus
+[Übersichtssuche](../overall_search.md) geöffnet, mit der Einträge aus
 allen Bereichen gefunden werden können.
 
 ### Benachrichtigungen

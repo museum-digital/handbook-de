@@ -1,14 +1,40 @@
-# Übersichts-Suche
+# Übersichtssuche
 
-Den rechten Rand der Menuleiste kennzeichnet ein farbiger Punkt. Dieser Punkt hat zwei Funktionen. Seine Farbigkeit verrät, zu welchem Bereich die aktuell aufgerufene Seite gehört. So ist zum Beispiel die Objektbearbeitung durch einen blauen Punkt gekennzeichnet, die Bearbeitung von Museumsinformationen durch einen roten Punkt etc.
+Die Übersichtssuche durchsucht alle Arten von Einträgen in musdb
+gleichzeitig, also Objekteinträge, Ausstellungseinträge, Raumeinträge und
+weitere, auf keine Übersichtsseiten beschränkt. Sie ist ein eigener
+Menüpunkt der Navigationsleiste; aufgerufen wird sie über das Lupen-Symbol
+(siehe [Navigationsleiste](./Navigation/README.md)).
 
- ![](../../assets/musdb/sucheueberalles.png)
+![Die geöffnete Übersichtssuche über allen Entitätstypen mit der Vorschlagsliste für den Suchbegriff „helme“](../../assets/musdb/ui/allgemeine-suche/Uebersichtssuche.webp)
 
-Die zweite Funktion dieses Punktes ist die Übersichts-Suche, d.h. eine Suche über alle Einträge hinweg, also auch über Einträge zu Literatur, Ausstellungen, Objekte etc.
+## Aufruf und Bedienung
 
-Ein Klick auf den Punkt (egal, in welcher Farbe er sich präsentiert) blendet am oberen Rand eine Suchleiste ein. Sobald dort mehr als zwei Buchstaben eingetippt wurden erscheint eine Vorschlagsliste mit jeweils 5 Vorschlägen aus den einzelnen Bereichen. Diese Vorschläge sind anklickbar und führen direkt zu den entsprechenden Seiten.
+Ein Klick auf das Lupen-Symbol blendet am oberen Bildschirmrand ein
+Suchfeld ein; der Rest des Bildschirms wird abgedunkelt, das Suchfeld
+bleibt darüber liegen.
 
- ![](../../assets/musdb/uebersichtssuche.jpg)
+Wird ein Suchbegriff eingegeben, erscheint unter dem Suchfeld eine
+Vorschlagsliste. Diese Liste enthält Einträge aus allen Bereichen,
+sortiert nach der Überschneidung mit dem Suchbegriff — es gibt keine
+Gruppierung nach Bereichen. Jeder Eintrag zeigt ein Vorschaubild (falls
+vorhanden), den Titel in fetter Schrift und darunter eine Zeile mit dem
+Typ des Eintrags und seiner Nummer; im Beispielbild sind das Einträge
+der Typen „object“ (Objekt), „exhibition“ (Ausstellung) und „space“ (Raum).
+
+Wurde für den eingegebenen Suchbegriff kein Treffer gefunden, wird eine
+leere Liste gezeigt.
+
+Ein Klick auf einen Eintrag der Liste öffnet die Bearbeitungsseite des
+jeweiligen Eintrags.
+
+## Schließen
+
+Die Übersichtssuche kann auf drei Wegen geschlossen werden:
+
+- Über die Escape-Taste
+- Durch einen Klick außerhalb der Liste
+- Durch das Entfernen des Suchbegriffs aus dem Suchfeld
 
 <div class="yt-embed" data-src="https://www.youtube-nocookie.com/embed/PTbFswLconE">
 <b>Anleitung auf Youtube</b><br />

@@ -80,7 +80,7 @@
     - [Seitenaufbau](./musdb/UI/Seitenaufbau.md)
     - [Navigationsleiste](./musdb/UI/Navigation/README.md)
       - [Theming](./musdb/UI/Navigation/Theming.md)
-    - [Übersichts-Suche](./musdb/UI/overall_search.md)
+    - [Übersichtssuche](./musdb/UI/overall_search.md)
     - [Tastenkürzel](./musdb/UI/Keyboard.md)
   - [Dashboard](./musdb/Dashboard/README.md)
   - [Museumsinformationen](./musdb/Museum/museumsinfo.md)
