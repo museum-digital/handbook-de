@@ -162,7 +162,7 @@
     - [Leihverkehre eingeben](./musdb/Leihverkehr/Leihverkehr-eingeben.md)
     - [Leihverkehre bearbeiten](./musdb/Leihverkehr/Leihverkehr-bearbeiten.md)
   - [Kontaktverwaltung (_Stichworte_)](./musdb/Kontaktverwaltung/README.md)
-    - [Kontakt suchen]()
+    - [Übersicht der Kontakte](./musdb/Kontaktverwaltung/Uebersicht.md)
     - [Kontakt eingeben](./musdb/Kontaktverwaltung/Kontakt-eingeben.md)
     - [Kontakt bearbeiten](./musdb/Kontaktverwaltung/Kontakt-bearbeiten.md)
   - [Transporte (Leer)](./musdb/Transporte/README.md)

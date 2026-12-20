@@ -24,6 +24,10 @@ ISIL steht für „International Standard Identifier for Libraries and Related O
 
 Institutionen sind im Kontext von museum-digital teilnehmende Museen und verwandte Einrichtungen. In den öffentlichen Portalen von museum-digital und in musdb bilden sie die grundlegende Einheit, mit der Benutzerkonten, Objekte usw. notwendigerweise verknüpft sind. Im Rahmen von musdb werden die Begriffe „Institution“ und „Museum“ synonym verwendet.
 
+## Kontakt
+
+Kontakte sind intern gespeicherte Personen- oder Institutionsinformationen in musdb, die nicht veröffentlichbar sind. Sie werden zum Beispiel bei internen Vorgängen wie Erwerbungen oder Leihverkehren genutzt und sind museumspezifisch. „Adressbuch“ ist ein Synonym. Kontakte sind nicht zu verwechseln mit den Personen und Institutionen aus den kontrollierten Vokabularen von museum-digital, die in öffentlichen oder veröffentlichbaren Kontexten genutzt und gemeinsam mit anderen Museen gepflegt werden.
+
 ## musdb
 
 musdb ist das Sammlungsmanagementsystem von museum-digital.
